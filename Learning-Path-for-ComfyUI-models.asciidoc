@@ -1,0 +1,48 @@
+Where to Learn About Models
+Community Resources:
+
+CivitAI - The main hub where people share and document models. Each model has descriptions, example images, and recommended settings
+Hugging Face - More technical documentation, often includes research papers and model cards
+ComfyUI Workflow Sharing Sites - Places like OpenArt, ComfyUI Examples where people share workflows with notes about which models they used and why
+
+Learning Through Practice:
+
+Clone Working Workflows - Start with proven workflows (like the one in this tutorial) and experiment by swapping one model at a time to see what changes
+Check Model Names - Names often hint at purpose: "flux-portrait", "sdxl-turbo", "controlnet-depth", "lora-realism"
+
+Categories to Understand
+Base Models (Checkpoints):
+
+These are your foundation - Stable Diffusion XL, Flux, Midjourney-style models
+Different bases are trained on different image types (realistic, anime, artistic)
+
+ControlNets:
+
+Each type captures specific information: depth, canny edges, pose, segmentation
+You learn by experimenting - "depth" preserves spatial layout, "openpose" keeps body positions
+
+LoRAs:
+
+Fine-tuning models for specific styles or subjects
+Usually named clearly: "realistic-portraits-lora", "product-photography-lora"
+
+Preprocessors:
+
+These extract information from images (like the DWPose, Canny extractors mentioned)
+Documentation usually explains what they detect
+
+Practical Tips for Keeping Up
+
+Don't try to learn everything - Focus on models for your specific use case (e-commerce, portraits, etc.)
+Join Communities:
+
+ComfyUI Discord/Reddit
+Model-specific discussion threads on CivitAI
+AI builder communities (like mentioned in the video)
+
+
+Read Workflow Comments - When you download workflows, people often annotate why they chose specific models
+Test Systematically - Keep one working workflow and swap ONE model at a time to understand its impact
+Follow Model Creators - Some researchers/creators consistently release quality models in specific niches
+
+The honest truth? Everyone's still learning. New models drop constantly. The pros just know where to look and have a mental framework for categorizing what each model type generally does. You build this intuition over time, not overnight.
