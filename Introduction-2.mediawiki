@@ -1,0 +1,102 @@
+== 🎨 ComfyUI Tutorial Series: Ep01 - Introduction and Installation ==
+{{Infobox video
+| title = ComfyUI Tutorial Series: Ep01 - Introduction and Installation
+| channel = pixaroma
+| length = ~21 minutes
+| topic = Stable Diffusion, Node-based workflow
+}}
+
+This article summarizes the content of the first episode in the ComfyUI tutorial series, covering the fundamentals of ComfyUI, installation steps, and generating your first image.
+
+---
+
+== What is Comfy UI? 🤔 ==
+
+Comfy UI is a **visual, node-based user interface** for Stable Diffusion AI. It allows users to build and manage complex image generation workflows by connecting individual functional blocks (**nodes**).
+
+=== Key Advantages ===
+* '''Visual Workflow:''' See the entire image generation pipeline clearly, as each node represents a specific function.
+* '''Flexibility & Control:''' Achieve fine-grained control over every step of the generation process.
+* '''No Coding:''' Workflows are designed entirely through **dragging and dropping** nodes.
+
+=== Key Disadvantages ===
+* '''Learning Curve:''' Mastering the function and connection of various nodes requires time and practice.
+* '''Initial Complexity:''' The detailed view of the process can be overwhelming for users new to node-based systems.
+
+---
+
+== Installation and Setup 💻 ==
+
+=== System Requirements ===
+{| class="wikitable"
+! Component
+! Recommendation
+! Note
+|-
+| '''GPU'''
+| Nvidia RTX Card
+| Preferred for fastest processing.
+|-
+| '''VRAM'''
+| 8 GB Minimum
+| Recommended for smoother workflow execution.
+|-
+| '''RAM'''
+| 16 GB System RAM
+| General recommendation for modern AI workflows.
+|}
+
+=== Installation Steps (Windows/Nvidia Portable Version) ===
+
+The recommended installation path for Windows users with Nvidia GPUs is the portable version.
+
+1.  '''Download:''' Obtain the direct download link for the **portable version** from the official ComfyUI GitHub page.
+2.  '''Extract:''' Extract the downloaded `.7z` archive (use a tool like 7zip or WinRAR) to a desired folder (e.g., `C:\ComfyUI`).
+3.  '''Run:''' Execute the batch file named '''`Run Nvidia GPU.bat`'''. This will open a command line window and automatically launch the ComfyUI interface in your default web browser.
+
+---
+
+== Loading Models and First Generation 🖼️ ==
+
+Upon launching, the default workflow will display an error if no model is loaded.
+
+=== Step 1: Downloading and Placing Checkpoints ===
+1.  '''Acquire Models:''' Download Stable Diffusion models (Checkpoints) from community sites like '''CivitAI''' (look for the `.safetensors` format).
+2.  '''Place Files:''' Move the downloaded model files into the following directory:
+    <code>ComfyUI/models/checkpoints</code>
+3.  '''Refresh:''' In the ComfyUI interface, click the '''Refresh''' button within the **Load Checkpoint** node to populate the dropdown list with your new models.
+
+=== Step 2: Generating an Image ===
+1.  '''Select Model:''' Choose your desired checkpoint model in the **Load Checkpoint** node.
+2.  '''Define Prompts:''' Update the **positive prompt** and the **negative prompt** in their respective nodes.
+3.  '''Execute:''' Click the **Q Prompt** button.
+4.  '''Result:''' The final image will appear in the **Save Image** node and be saved to the <code>ComfyUI/output</code> folder.
+
+---
+
+== Understanding the Default Workflow Nodes 🧩 ==
+
+The basic workflow demonstrates the essential stages of the Stable Diffusion pipeline:
+
+* '''<code>Load Checkpoint</code>''': Loads the core AI model.
+* '''<code>CLIP Text Encode Prompt</code> (x2)''': Converts the text (prompts) into numerical data (conditioning).
+* '''<code>KSampler</code>''': The core engine, which uses the model and prompts to generate a **latent image**.
+* '''<code>VAE Decode</code>''': Transforms the compressed latent representation into a visible, full-color image.
+* '''<code>Save Image</code>''': Outputs the final image file.
+
+---
+
+== Workflow Management and Sharing 💾 ==
+
+* '''Saving Workflows:''' You can save your entire node layout, settings, and prompts as a **JSON file**.
+* '''Loading from Image:''' A key feature of ComfyUI is the ability to **drag and drop a generated image** back into the interface. This loads the exact workflow and parameters used for reproducibility.
+
+---
+
+== Recommended Enhancement: Comfy UI Manager 🔧 ==
+
+The **Comfy UI Manager** simplifies maintenance and feature expansion.
+
+1.  '''Install:''' Use the command line to install the Manager into the <code>ComfyUI/custom_nodes</code> folder.
+2.  '''Access:''' After restarting Comfy UI, a **Manager** button will appear in the interface.
+3.  '''Benefits:''' It allows for easy updates, restarts, and crucially, simplifies the installation of **missing nodes** when loading complex, shared workflows.
