@@ -1,0 +1,217 @@
+{{Infobox tutorial
+| title = ComfyUI Complete Tutorial 🎨
+| subject = AI Image Generation (Stable Diffusion)
+| difficulty = Beginner to Advanced
+| time = Variable
+}}
+== 🎨 ComfyUI Complete Tutorial: Master Node-Based AI Image Generation ==
+ComfyUI is a powerful, node-based interface for Stable Diffusion that gives you complete control over your AI image generation workflow.
+
+=== Welcome to ComfyUI! 🚀 ===
+ComfyUI is a powerful, node-based interface for Stable Diffusion that gives you complete control over your AI image generation workflow.
+
+{| class="wikitable" style="width: 100%; background: #667eea; color: white;"
+|+ '''🎯 What You'll Learn:'''
+|
+* What ComfyUI is and why it's powerful
+* How to use the interface and create workflows
+* Common use cases and applications
+* Core components and nodes
+* Your learning path from beginner to advanced
+* Best resources to master ComfyUI
+|}
+
+'''Let's get started on your ComfyUI journey! →'''
+
+---
+=== What is ComfyUI? 🤔 ===
+'''ComfyUI''' is a node-based graphical user interface for Stable Diffusion that allows you to design and execute complex image generation workflows visually.
+
+==== Key Features: ====
+{| class="wikitable" style="text-align: center; width: 100%;"
+! style="background: #f5f7fa;" | 🎨 Visual Workflows
+! style="background: #f5f7fa;" | ⚡ Efficient
+! style="background: #f5f7fa;" | 🔧 Flexible
+! style="background: #f5f7fa;" | 📦 Extensible
+|-
+| Design pipelines with drag-and-drop nodes
+| Only re-executes changed parts
+| Complete control over every step
+| Custom nodes and plugins
+|}
+
+==== Why Choose ComfyUI? ====
+* '''Power Users:''' Fine-grained control over generation parameters
+* '''Efficiency:''' Faster iterations, only processes what changed
+* '''Flexibility:''' Build custom workflows for any use case
+* '''Learning:''' Visual representation helps understand AI pipelines
+* '''Community:''' Share and reuse workflows easily
+
+---
+=== How to Use ComfyUI 🎮 ===
+==== Basic Workflow: ====
+# <span style="font-size: 1.5em;">1️⃣</span> Add nodes by right-clicking or double-clicking on the canvas
+# <span style="font-size: 1.5em;">2️⃣</span> Connect nodes by dragging from output (right) to input (left)
+# <span style="font-size: 1.5em;">3️⃣</span> Configure each node's parameters in the node interface
+# <span style="font-size: 1.5em;">4️⃣</span> Click "Queue Prompt" to execute your workflow
+
+==== Essential Controls: ====
+* '''Right-click:''' Add nodes menu
+* '''Double-click:''' Quick node search
+* '''Middle mouse / Space + drag:''' Pan canvas
+* '''Mouse wheel:''' Zoom in/out
+* '''Delete key:''' Remove selected nodes
+* '''Ctrl/Cmd + drag:''' Select multiple nodes
+
+<div style="background: #667eea; color: white; padding: 10px; border-radius: 5px;">
+'''💡 Pro Tip:''' Save your workflows as JSON files to reuse them later or share with others!
+</div>
+
+---
+=== Use Cases & Applications 💼 ===
+
+<div style="background: #f0f4ff; border-left: 4px solid #764ba2; padding: 10px; margin: 5px 0; border-radius: 3px;">
+'''🎨 Creative Art Generation'''
+Create custom artistic workflows with multiple style passes, controlnets, and refinement stages
+</div>
+
+<div style="background: #f0f4ff; border-left: 4px solid #764ba2; padding: 10px; margin: 5px 0; border-radius: 3px;">
+'''🔄 Image-to-Image Transformation'''
+Transform existing images with precise control over denoising, strength, and style transfer
+</div>
+
+<div style="background: #f0f4ff; border-left: 4px solid #764ba2; padding: 10px; margin: 5px 0; border-radius: 3px;">
+'''📐 ControlNet Applications'''
+Use pose, depth, canny edge, or other control methods for precise composition control
+</div>
+
+<div style="background: #f0f4ff; border-left: 4px solid #764ba2; padding: 10px; margin: 5px 0; border-radius: 3px;">
+'''🎬 Video Frame Processing'''
+Batch process video frames with consistent styling and temporal coherence
+</div>
+
+<div style="background: #f0f4ff; border-left: 4px solid #764ba2; padding: 10px; margin: 5px 0; border-radius: 3px;">
+'''🔍 Upscaling & Refinement'''
+Multi-stage upscaling workflows with detail enhancement and face restoration
+</div>
+
+<div style="background: #f0f4ff; border-left: 4px solid #764ba2; padding: 10px; margin: 5px 0; border-radius: 3px;">
+'''🧪 Experimentation & Research'''
+Test different models, samplers, and techniques in complex comparative workflows
+</div>
+
+---
+=== Core Components & Nodes 🧩 ===
+
+==== Essential Node Categories: ====
+
+{| class="wikitable" style="width: 100%;"
+! style="background: #c3cfe2;" | 📥 Loaders
+! style="background: #c3cfe2;" | ✍️ Conditioning
+! style="background: #c3cfe2;" | 🎲 Sampling
+! style="background: #c3cfe2;" | 🖼️ Decoding
+! style="background: #c3cfe2;" | 💾 Output
+|-
+| '''CheckpointLoader:''' Load Stable Diffusion models
+| '''CLIPTextEncode:''' Convert text prompts to conditioning
+| '''KSampler:''' Main image generation node
+| '''VAEDecode:''' Convert latent to image
+| '''SaveImage:''' Export generated images
+|-
+| '''VAELoader:''' Load custom VAE models
+| '''ConditioningCombine:''' Merge multiple prompts
+| '''KSamplerAdvanced:''' Fine-tuned control over sampling
+| '''VAEEncode:''' Convert image to latent
+| '''PreviewImage:''' Quick preview without saving
+|-
+| '''LoadImage:''' Import images for processing
+| &nbsp;
+| &nbsp;
+| &nbsp;
+| &nbsp;
+|}
+
+---
+=== Your Learning Path 🛤️ ===
+
+==== Beginner Level (Week 1-2): ====
+* Install ComfyUI and required models
+* Understand the basic default workflow
+* Learn to connect nodes and modify prompts
+* Experiment with different samplers and steps
+* Save and load workflows
+
+==== Intermediate Level (Week 3-4): ====
+* Explore image-to-image workflows
+* Learn ControlNet integration
+* Use LoRA models for style control
+* Create multi-stage refinement workflows
+* Understand VAE and its impact
+
+==== Advanced Level (Month 2+): ====
+* Build complex custom workflows
+* Install and use custom nodes
+* Batch processing and automation
+* Video frame processing pipelines
+* Optimize for speed and quality
+* Create and share custom solutions
+
+---
+=== Best Resources to Learn 📚 ===
+
+<div style="background: white; border: 2px solid #667eea; padding: 10px; margin: 5px 0; border-radius: 5px;">
+'''🌐 Official Documentation'''
+* '''ComfyUI GitHub:''' [[github.com/comfyanonymous/ComfyUI|link to GitHub]]
+* Complete documentation, examples, and troubleshooting
+</div>
+
+<div style="background: white; border: 2px solid #667eea; padding: 10px; margin: 5px 0; border-radius: 5px;">
+'''🎥 YouTube Channels'''
+* '''Olivio Sarikas:''' Excellent ComfyUI tutorials
+* '''Sebastian Kamph:''' Advanced workflows and techniques
+* '''NerdyRodent:''' In-depth technical guides
+</div>
+
+<div style="background: white; border: 2px solid #667eea; padding: 10px; margin: 5px 0; border-radius: 5px;">
+'''💬 Community Platforms'''
+* '''Reddit:''' r/StableDiffusion, r/comfyui
+* '''Discord:''' Official ComfyUI Discord server
+* '''CivitAI:''' Workflow sharing community
+</div>
+
+<div style="background: white; border: 2px solid #667eea; padding: 10px; margin: 5px 0; border-radius: 5px;">
+'''📦 Custom Nodes'''
+* '''ComfyUI Manager:''' Essential for installing custom nodes
+* '''GitHub Collections:''' Browse community custom nodes
+</div>
+
+<div style="background: white; border: 2px solid #667eea; padding: 10px; margin: 5px 0; border-radius: 5px;">
+'''🎓 Practice Resources'''
+* '''OpenArt.ai:''' Download and study workflows
+* '''ComfyUI Examples:''' Official example workflows
+</div>
+
+---
+=== Getting Started Today! 🎯 ===
+
+{| class="wikitable" style="width: 100%; background: #667eea; color: white;"
+|+ '''Quick Start Checklist:'''
+|
+* ✅ Install ComfyUI (Portable or GitHub)
+* ✅ Download a Stable Diffusion checkpoint model
+* ✅ Launch ComfyUI and open the default workflow
+* ✅ Change the prompt and generate your first image
+* ✅ Experiment with different settings
+|}
+
+==== Next Steps: ====
+# '''Practice daily:''' Generate images with different prompts
+# '''Study workflows:''' Download examples from the community
+# '''Join communities:''' Ask questions and share results
+# '''Build gradually:''' Start simple, add complexity over time
+# '''Document learning:''' Save your best workflows
+
+<div style="background: #667eea; color: white; padding: 15px; border-radius: 8px; margin-top: 15px; text-align: center;">
+=== 🎉 You're Ready to Start! ===
+ComfyUI opens up endless creative possibilities. Take it one step at a time, experiment freely, and enjoy the journey!
+</div>
