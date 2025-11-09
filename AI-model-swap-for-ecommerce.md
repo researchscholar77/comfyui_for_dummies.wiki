@@ -402,4 +402,240 @@ The 95%+ cost reduction and near-instant generation time make this technology es
 
 ---
 
+## References & Resources
+
+### Academic & Technical Papers
+
+1. **Meta's Leffa (Learning Flow Fields in Attention)**
+   - Paper: "Learning Flow Fields in Attention for Controllable Person Image Generation" (December 2024)
+   - arXiv: 2412.08486
+   - Hugging Face: https://huggingface.co/franciszzj/Leffa
+   - Key Innovation: Reduces fine-grained texture distortion in virtual try-on by explicitly guiding attention layers
+   - Available Models: Virtual try-on (VITON-HD, DressCode) and pose transfer (DeepFashion)
+
+2. **Meta's Segment Anything Model (SAM & SAM2)**
+   - SAM2 Project: https://ai.meta.com/sam2
+   - GitHub: https://github.com/facebookresearch/segment-anything-2
+   - License: Apache 2.0 (open source)
+   - Key Feature: 6x more accurate than original SAM for image segmentation
+   - Dataset: SA-V with 51,000+ videos and 600,000+ masklets
+
+### AI Model Swap Platforms & Tools
+
+#### Commercial Solutions
+
+3. **Pic Copilot**
+   - Website: https://www.piccopilot.com/tools/tryon
+   - Features: Virtual try-on, AI model swap, fashion reels, product avatars
+   - Reduction in returns: Up to 40% for fit/design issues
+   - Supports: Tops, bottoms, dresses, jumpsuits, accessories
+
+4. **iFoto AI Fashion Models**
+   - Website: https://www.ifoto.ai/ai-fashion-models
+   - Capabilities: Generate male/female models with customizable attributes
+   - Diversity: Plus-size models, various skin tones, body shapes
+   - Commercial Use: Users own all generated images
+
+5. **Modelia**
+   - Website: https://modelia.ai
+   - Specialization: Fashion e-commerce image generation
+   - Features: Outfit swaps, pose changes, flat-to-model transformation
+   - Used By: Fashion businesses, photographers, marketing agencies
+
+6. **SellerPic**
+   - Website: https://www.sellerpic.ai
+   - Focus: E-commerce product photography
+   - Features: Background replacement, customizable diversity, AI model swap
+   - Integration: Automated background removal and clothing identification
+
+7. **Veesual**
+   - Website: https://www.veesual.ai
+   - Enterprise Focus: Large catalogs, diverse audiences, global deployment
+   - Features: Switch Model, Look Inspiration, Mix & Match
+   - Precision: Uses exact sizing data for accurate visualization
+
+### ComfyUI Workflows & Extensions
+
+#### Model Swap Extensions
+
+8. **ComfyUI Segment Anything**
+   - GitHub: https://github.com/storyicon/comfyui_segment_anything
+   - Combines: Grounding DINO + SAM for semantic segmentation
+   - Purpose: Segment any element using text prompts
+   - Models Required: BERT, Grounding DINO, SAM
+
+9. **ComfyUI Segment Anything 2**
+   - GitHub (Kijai): https://github.com/kijai/ComfyUI-segment-anything-2
+   - GitHub (neverbiasu): https://github.com/neverbiasu/ComfyUI-SAM2
+   - Models: Tiny, Small, Large, Base_plus
+   - Features: Video and image segmentation with memory architecture
+
+10. **ReActor Node (Face Swap)**
+    - GitHub: https://github.com/Gourieff/comfyui-reactor-node
+    - Models: inswapper_128.onnx, retinaface_resnet50
+    - Features: Fast face swap, high-resolution upscaling, CPU-friendly
+    - Face Restoration: GFPGANv1.4, CodeFormer
+
+#### Community Workflow Platforms
+
+11. **RunComfy**
+    - Website: https://www.runcomfy.com
+    - Features: 200+ curated ComfyUI workflows
+    - Benefits: Pre-configured nodes and models, cloud-based execution
+    - Tutorials: https://www.runcomfy.com/tutorials
+
+12. **Civitai**
+    - Website: https://civitai.com
+    - Content: User-contributed ComfyUI workflows and models
+    - Focus Areas: Face swap, virtual try-on, style transfer
+
+### Market Research & Industry Reports
+
+13. **Google Virtual Try-On Impact** (July 2025)
+    - Article: Digital Commerce 360
+    - Statistics: 60% more high-quality views than standard listings
+    - User Behavior: Average 4 different models tried per product
+    - Conversion Lifts: Estée Lauder (2.5x), e.l.f. Cosmetics (200%)
+
+14. **Virtual Try-On Market Growth**
+    - Source: Valuates Research (May 2025)
+    - Market Size: $5.8B (2024) → $27.7B (2031)
+    - Growth Drivers: Smartphone adoption, AI personalization, high return rates
+    - Impact: Financial advantages, environmental sustainability
+
+15. **eMarketer Report** (September 2024)
+    - Focus: Virtual try-on engagement metrics
+    - Finding: Shoppers more likely to visit brand websites after AR engagement
+    - Platform: Google Search AR try-on features
+
+### Technical Implementation Guides
+
+16. **ComfyUI Face Swap Tutorials**
+    - Comflowy Guide: https://www.comflowy.com/blog/face-swap
+    - RunComfy Tutorial: Face swap workflow guides
+    - Civitai Workflows: Community-shared implementations
+    - Methods: ReActor, IPAdapter, InstantID
+
+17. **Advanced Face Swap Workflows**
+    - MyAIForce Guide: InstantID + IP-Adapter + FaceDetailer
+    - Publication: August 2025
+    - Features: High-freedom face swapping with similarity control
+    - Nodes: Impact Pack, InstantID (cubiq), ComfyUI IP-Adapter Plus
+
+### Development Tools & Frameworks
+
+18. **InsightFace**
+    - Purpose: Face analysis and recognition
+    - Model: inswapper_128.onnx (pre-trained)
+    - Used In: ReActor, face detection pipelines
+
+19. **ControlNet Models**
+    - Types: Depth maps, line art, pose detection, Canny edge
+    - Application: Preserving composition during model swaps
+    - Integration: Compatible with SDXL and SD 1.5
+
+20. **Diffusion Models**
+    - DreamShaper XL: Base generation model
+    - Flux Model: High-resolution portrait enhancement
+    - SDXL: Stable Diffusion XL for photorealistic outputs
+
+### Learning Resources
+
+21. **Meta AI Blog**
+    - Segment Anything Updates: https://ai.meta.com/blog/segment-anything-2
+    - AR Try-On Features: Meta for Business documentation
+    - Research Papers: Latest computer vision advancements
+
+22. **Roboflow SAM Guide**
+    - Tutorial: https://blog.roboflow.com/how-to-use-segment-anything-model-sam
+    - Date: January 2024
+    - Content: SAM implementation, mask generation, dataset conversion
+    - Tools: Roboflow Inference server for scalable deployment
+
+23. **Future Thinker Blog**
+    - Article: "Object Segmentation with Meta's SAM 2 in ComfyUI"
+    - Date: August 2024
+    - Topics: SAM2 + Florence 2 integration, AnimateDiff workflows
+    - Workflow Downloads: Patreon resources
+
+### Cloud Platforms & APIs
+
+24. **Runway ML**
+    - Use Case: Prototyping AI workflows
+    - Benefits: Better GPU hardware, rapid iteration
+
+25. **Run Comfy Cloud**
+    - Use Case: Production deployment
+    - Benefits: Optimized for ComfyUI, pre-configured environments
+
+26. **Meta AR Try-On APIs**
+    - Facebook Business: Dynamic Ads integration
+    - Features: AR product catalogs, automatic product matching
+    - Documentation: https://www.facebook.com/business/news
+
+### Privacy & Ethical Guidelines
+
+27. **AI Virtual Try-On Privacy**
+    - Meta Privacy Notice: https://www.meta.com/help/ai-glasses
+    - Best Practices: User consent, data transparency, authentic representation
+    - Compliance: GDPR, regional data protection laws
+
+### Additional Resources
+
+28. **Stable Diffusion Tutorials**
+    - Website: https://www.stablediffusiontutorials.com
+    - SAM2 Tutorial: September 2025
+    - Topics: Object tracking, mask creation, video segmentation
+
+29. **OpenArt Workflows**
+    - Platform: https://openart.ai/workflows
+    - Content: ComfyUI SAM2 workflows
+    - Community: Shared implementations and examples
+
+30. **Segmind Blog**
+    - Tutorial: "How to Swap Faces Using ComfyUI"
+    - Date: July 2024
+    - Tools: ReActor comparison, Pixelflow alternatives
+    - Ethical Guidelines: Responsible AI usage recommendations
+
+---
+
+### Quick Reference Table
+
+| Technology | Primary Use | Key Benefit | License |
+|------------|-------------|-------------|---------|
+| Meta Leffa | Virtual Try-On | Reduced texture distortion | Open Source |
+| SAM/SAM2 | Object Segmentation | 6x accuracy improvement | Apache 2.0 |
+| ReActor | Face Swap | CPU-friendly, high-res | Open Source |
+| Grounding DINO | Object Detection | Text-prompt segmentation | Open Source |
+| ControlNet | Composition Preservation | Multi-model guidance | Open Source |
+| Flux Model | Image Enhancement | Portrait quality refinement | Varies |
+
+---
+
+### Citation Format
+
+For academic or professional use, cite key sources as:
+
+**Leffa:**
+```
+Zhou, Z., et al. (2024). Learning Flow Fields in Attention for 
+Controllable Person Image Generation. arXiv:2412.08486.
+```
+
+**SAM2:**
+```
+Meta AI Research (2024). Segment Anything 2: Real-time Video 
+Segmentation. https://ai.meta.com/sam2
+```
+
+**Market Data:**
+```
+Valuates Research (2025). Virtual Try-On Market Report. 
+Projected Growth $5.8B to $27.7B (2024-2031).
+```
+
+---
+
 *Tutorial Version 1.0 | Updated November 2025*
+*Last Reference Update: November 9, 2025*
